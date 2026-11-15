@@ -25,7 +25,7 @@ A web application to explore and compare LeetCode contest performance. Search fo
 
 ## LLM-assisted detection
 
-A user who pastes a model's answers gets a better rank because they finish sooner, not because they solve more. The detection compares each user's finish time with the finish times of others who reached the same score in the same contest. An unsupervised anomaly detection model (Isolation Forest) learns how fast a score could realistically be reached without LLM help, which gives each contest a time threshold for each score. Users who finish faster than that threshold are flagged. Rule-based checks then remove users whose track record makes such a result believable, such as LeetCode's top-ranked players.
+A user who pastes a model's answers gets a better rank because they finish sooner, not because they solve more. The detection compares each user's finish time with the finish times of others who reached the same score in the same contest. An unsupervised anomaly detection model learns how fast a score could realistically be reached without LLM help using historical data from when LLMs didn't exist, this gives each contest a time threshold for each score. Users who finish faster than that threshold are flagged. Rule-based checks then remove users whose track record makes such a result believable, such as LeetCode's top-ranked players.
 
 A flag means a finish was out of the ordinary, not that the user cheated. Read it as a reason to look closer.
 
